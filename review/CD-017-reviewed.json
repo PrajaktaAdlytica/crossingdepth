@@ -1,0 +1,36 @@
+{
+  "label": "DEMO · SIMULATED DATA",
+  "workspace": "North Reach (fictional)",
+  "crossing": "CD-017",
+  "drawing": "D-04 · Rev C",
+  "sources": [
+    "D-04 Rev C",
+    "TH-09 Rev 2",
+    "FN-09",
+    "P09-1"
+  ],
+  "sourceDate": "01 Dec 2026",
+  "reference": "Identity mismatch",
+  "evidenceClass": "Unresolved",
+  "decision": "Unresolved",
+  "reason": "Wrong utility line",
+  "reviewer": "A. Vale",
+  "reviewedAt": "2026-12-12T17:13:02.412Z",
+  "engineerApproval": "Pending",
+  "exportStatus": "Reviewed exception",
+  "exportedAt": "2026-12-12T17:13:02.844Z",
+  "history": [
+    {
+      "event": "Candidate field record linked",
+      "source": "TH-09 · Rev 2"
+    },
+    {
+      "event": "Unresolved",
+      "at": "2026-12-12T17:13:02.412Z"
+    },
+    {
+      "event": "Review exported",
+      "at": "2026-12-12T17:13:02.844Z"
+    }
+  ]
+}
