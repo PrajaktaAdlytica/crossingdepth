@@ -165,6 +165,7 @@ export function Header() {
                 ["Solutions", "/solutions"],
                 ["Resources", "/resources"],
                 ["About", "/about"],
+        ["Team", "/team"],
                 ["Sign in", "/sign-in"],
                 ["Demo workbench", "/demo"],
               ].map(([n, u]) => (
@@ -233,6 +234,7 @@ export function Footer() {
       "Company",
       [
         ["About", "/about"],
+        ["Team", "/team"],
         ["Contact", "/contact"],
         ["Privacy", "/privacy"],
         ["Sign in", "/sign-in"],

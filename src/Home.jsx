@@ -1,3 +1,4 @@
+import Team from "./Team";
 import { Workflow } from "./EvidencePlate";
 export { Workflow };
 import Opening from "./Opening";
@@ -571,6 +572,7 @@ export function Home() {
       <Suite />
       <Demo embedded />
       <Roles />
+      <Team />
       <Pilot />
       <Feedback />
       <Pricing />

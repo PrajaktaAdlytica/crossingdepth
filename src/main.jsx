@@ -5,6 +5,7 @@ import { MotionConfig } from "framer-motion";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import "./style.css";
+import Team from "./Team";
 import { Header, Footer } from "./ui";
 import { Home } from "./Home";
 import Demo from "./Demo";
@@ -77,6 +78,7 @@ function App() {
           <Route path="/products" element={<Portfolio />} />
           <Route path="/products/:slug" element={<Product />} />
           <Route path="/platform" element={<Platform />} />
+          <Route path="/team" element={<Team full />} />
           <Route path="/pilot" element={<PilotPage />} />
           <Route path="/pricing" element={<PricingPage />} />
           <Route path="/demo" element={<Demo />} />
